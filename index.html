@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>유아 수화 놀이 앱</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌟 수화 놀이 학습 🌟</h1>
+            <p>4세 유아를 위한 재미있는 수화 학습 앱</p>
+        </header>
+
+        <nav class="game-nav">
+            <button class="nav-btn active" data-game="gesture">✋ 수화 몸짓으로 따라하기</button>
+            <button class="nav-btn" data-game="voice-follow">🗣️ 수화 음성으로 따라하기</button>
+            <button class="nav-btn" data-game="sentence">📝 문장놀이</button>
+            <button class="nav-btn" data-game="voice-impl">🎵 음성 구현 따라하기 놀이</button>
+        </nav>
+
+        <main class="game-container">
+            <!-- 수화 몸짓 따라하기 섹션 -->
+            <div id="gesture-game" class="game-section active">
+                <h2>✋ 수화 몸짓으로 따라하기</h2>
+                <div class="gesture-container">
+                    <div class="phrase-display" id="gesture-phrase">
+                        <!-- 수화 문구가 여기에 표시됩니다 -->
+                    </div>
+                    <div class="gesture-animation" id="gesture-animation">
+                        <!-- 손 동작 애니메이션이 여기에 표시됩니다 -->
+                    </div>
+                    <button class="follow-btn" id="follow-gesture">따라하기 시작!</button>
+                </div>
+            </div>
+
+            <!-- 수화 음성 따라하기 섹션 -->
+            <div id="voice-follow-game" class="game-section">
+                <h2>🗣️ 수화 음성으로 따라하기</h2>
+                <div class="voice-follow-container">
+                    <div class="phrase-display" id="voice-follow-phrase">
+                        <!-- 수화 문구가 여기에 표시됩니다 -->
+                    </div>
+                    <div class="voice-options" id="voice-follow-options">
+                        <!-- 음성 선택 버튼들이 생성됩니다 -->
+                    </div>
+                    <button class="record-btn" id="voice-follow-record">🎤 말하기</button>
+                </div>
+            </div>
+
+            <!-- 문장놀이 섹션 -->
+            <div id="sentence-game" class="game-section">
+                <h2>📝 문장놀이</h2>
+                <div class="sentence-builder">
+                    <div class="sentence-display" id="sentence-display">
+                        <!-- 수화 문장이 여기에 표시됩니다 -->
+                    </div>
+                    <div class="sign-bank" id="sign-bank">
+                        <!-- 수화 선택지가 생성됩니다 -->
+                    </div>
+                    <button class="check-btn" id="check-sentence">확인하기</button>
+                </div>
+            </div>
+
+            <!-- 음성 구현 따라하기 놀이 섹션 -->
+            <div id="voice-impl-game" class="game-section">
+                <h2>🎵 음성 구현 따라하기 놀이</h2>
+                <div class="voice-impl-container">
+                    <div class="phrase-display" id="voice-impl-phrase">
+                        <!-- 수화 문구와 음성이 표시됩니다 -->
+                    </div>
+                    <div class="gesture-animation" id="voice-impl-animation">
+                        <!-- 손 동작과 음성 동기화 애니메이션 -->
+                    </div>
+                    <button class="follow-btn" id="follow-voice-impl">따라하기!</button>
+                    <div class="feedback" id="voice-impl-feedback"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>💕 재미있게 수화 배워요! 💕</p>
+        </footer>
+        
+        <!-- 그래픽 효과 요소들 -->
+        <div id="particles-container"></div>
+        <div id="celebration-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
